@@ -1,0 +1,21 @@
+# Local build output and IDE state
+**/bin/
+**/obj/
+**/.vs/
+**/.idea/
+*.user
+*.suo
+*.dll
+*.pdb
+
+# Local server references and private data
+**/lib/
+**/libs/
+**/references/
+**/backups/
+**/server-data/
+*.log
+.env
+.env.*
+!.env.example
+*.private.*
