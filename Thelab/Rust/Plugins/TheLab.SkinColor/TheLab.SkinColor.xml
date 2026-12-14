@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Enabled>true</Enabled>
+  <Whitelist>
+    <!-- <SteamID>76561198000000001</SteamID> -->
+  </Whitelist>
+  <SkinColors>
+    <Color R="244" G="230" B="210" />
+    <Color R="217" G="202" B="180" />
+    <Color R="190" G="165" B="130" />
+    <Color R="157" G="136" B="107" />
+    <Color R="112" G="96" B="73" />
+    <Color R="75" G="61" B="49" />
+    <Color R="51" G="44" B="37" />
+    <Color R="35" G="31" B="28" />
+  </SkinColors>
+</Configuration>

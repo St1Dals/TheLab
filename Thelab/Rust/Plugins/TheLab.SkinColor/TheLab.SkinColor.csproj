@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>TheLab.SkinColor</AssemblyName>
+    <RootNamespace>TheLab.SkinColor</RootNamespace>
+    <Version>1.0.0</Version>
+    <RefsDir Condition="'$(RefsDir)' == ''">$(MSBuildProjectDirectory)/references</RefsDir>
+    <HarmonyDir Condition="'$(HarmonyDir)' == ''">$(RefsDir)/Libraries</HarmonyDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Tests/**/*.cs" />
+    <EmbeddedResource Include="TheLab.SkinColor.xml" LogicalName="TheLab.SkinColor.xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Rocket.API" HintPath="$(RefsDir)/Rocket/Rocket.API.dll" Private="false" />
+    <Reference Include="Rocket.Core" HintPath="$(RefsDir)/Rocket/Rocket.Core.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(RefsDir)/Managed/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(RefsDir)/Managed/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(RefsDir)/Managed/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="com.rlabrecque.steamworks.net" HintPath="$(RefsDir)/Managed/com.rlabrecque.steamworks.net.dll" Private="false" />
+    <Reference Include="SDG.NetTransport" HintPath="$(RefsDir)/Managed/SDG.NetTransport.dll" Private="false" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(RefsDir)/Managed/Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="UnturnedDat" HintPath="$(RefsDir)/Managed/UnturnedDat.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(HarmonyDir)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>
